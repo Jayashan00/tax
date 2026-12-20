@@ -1,0 +1,82 @@
+{
+  "selfHosted": false,
+  "photos": {
+    "poolSunset": {
+      "id": "pool-sunset",
+      "src": "https://images.unsplash.com/photo-1460627390041-532a28402358",
+      "by": "Recal Media",
+      "page": "https://unsplash.com/photos/low-angle-photo-of-coconut-trees-beside-body-of-water-ueBIGLmiI5A",
+      "alt": "Resort pool and coconut palms at sunset in Negombo, Sri Lanka"
+    },
+    "beachAerial": {
+      "id": "beach-aerial",
+      "src": "https://images.unsplash.com/photo-1711450470988-fb3bfc707c9c",
+      "by": "sander traa",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-beach-with-palm-trees-1o7pJiKm8Io",
+      "alt": "Aerial view of a palm-lined beach and pool at Silent Beach, Tangalle, Sri Lanka"
+    },
+    "palmBeach": {
+      "id": "palm-beach",
+      "src": "https://images.unsplash.com/photo-1580910527739-556eb89f9d65",
+      "by": "Dinuka Lankaloka",
+      "page": "https://unsplash.com/photos/palm-trees-on-beach-shore-during-daytime-iduEaeBB_rQ",
+      "alt": "Palm trees above the beach at Coconut Tree Hill, Mirissa, Sri Lanka"
+    },
+    "bell": {
+      "id": "service-bell",
+      "src": "https://images.unsplash.com/photo-1758708536313-e7055ddba277",
+      "by": "Jonathan Cosens Photography",
+      "page": "https://unsplash.com/photos/a-vintage-brass-service-bell-on-a-wooden-desk-ZiMY3tT7y5Q",
+      "alt": "Brass service bell on a wooden reception desk"
+    },
+    "creator": {
+      "id": "creator-phone",
+      "src": "https://images.unsplash.com/photo-1764162051225-a5fa111c5ce1",
+      "by": "Detail .co",
+      "page": "https://unsplash.com/photos/smartphone-recording-a-person-on-a-tripod-RtHTiKnZ_tk",
+      "alt": "Smartphone on a tripod recording a livestream"
+    },
+    "watching": {
+      "id": "watching-video",
+      "src": "https://images.unsplash.com/photo-1764664281859-36f1b637b6a8",
+      "by": "Detail .co",
+      "page": "https://unsplash.com/photos/person-watching-video-on-smartphone-screen-of-smartphone-2WRks8M4eIc",
+      "alt": "Person watching a video on a smartphone"
+    },
+    "charts": {
+      "id": "desk-charts",
+      "src": "https://images.unsplash.com/photo-1707157284454-553ef0a4ed0d",
+      "by": "Jakub Żerdzicki",
+      "page": "https://unsplash.com/photos/heiYgqp0Tsk",
+      "alt": "Office desk with a smartphone and printed financial charts"
+    },
+    "tablet": {
+      "id": "tablet-charts",
+      "src": "https://images.unsplash.com/photo-1707157281599-d155d1da5b4c",
+      "by": "Jakub Żerdzicki",
+      "page": "https://unsplash.com/photos/ykgLX_CwtDw",
+      "alt": "Person reviewing charts on a tablet with a stylus"
+    },
+    "train": {
+      "id": "ella-train",
+      "src": "https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9",
+      "by": "Hendrik Cornelissen",
+      "page": "https://unsplash.com/photos/blue-train-on-nine-arches-bridge-jpTT_SAU034",
+      "alt": "Blue train crossing the Nine Arches Bridge in Ella, Sri Lanka"
+    },
+    "sigiriya": {
+      "id": "sigiriya",
+      "src": "https://images.unsplash.com/photo-1612862862126-865765df2ded",
+      "by": "Dylan Shaw",
+      "page": "https://unsplash.com/photos/brown-rock-formation-on-green-grass-field-during-daytime-smUAKwMT8XA",
+      "alt": "Sigiriya rock fortress rising above forest, Sri Lanka"
+    },
+    "phoneVideo": {
+      "id": "phone-video",
+      "src": "https://images.unsplash.com/photo-1647301710487-d76ec2ad2ada",
+      "by": "Collabstr",
+      "page": "https://unsplash.com/photos/a-person-holding-a-cell-phone-with-a-video-on-it-iF2xQP0olKU",
+      "alt": "Person holding a phone with a video playing"
+    }
+  }
+}
